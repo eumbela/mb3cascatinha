@@ -1,0 +1,63 @@
+{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    }
+
+    header {
+    background: #fffb1c;
+    color: #000000;
+    padding: 20px;
+    text-align: center;
+    }
+
+    nav ul {
+    color:#000000
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    }
+
+    nav a {
+    color: #ff0000;
+    text-decoration: none;
+    }
+
+    main {
+    padding: 20px;
+    line-height: 1.6;
+    }
+
+    section {
+    margin-bottom: 30px;
+    }
+
+    h2 {
+    color: #ff0000;
+    margin-bottom: 10px;
+    }
+
+    ul {
+    margin-left: 20px;
+    }
+
+    code {
+    background: #fcf266;
+    padding: 2px 4px;
+    border-radius: 4px;
+    }
+
+    footer {
+    background: #fffb00;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    }
+
+    body {
+    background-color: #f7f898;
+    }
+    <p>&copy; 2025 - Resumo de CSS</p>
+  </footer>

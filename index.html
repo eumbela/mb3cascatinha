@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel= "stylesheet" href="style.css">
+    <title>Conteúdo do Marcio divo 00</title>
+</head>
+<body>
+   <header>
+    <h1>Resumo de CSS</h1>
+    <nav>
+      <ul>
+        <li><a href="#cascata">Cascata</a></li>
+        <li><a href="#especificidade">Especificidade</a></li>
+        <li><a href="#seletores">Seletores</a></li>
+        <li><a href="#pseudo">Pseudo-classes</a></li>
+        <li><a href="#display">Display</a></li>
+        <li><a href="#elementos">Elementos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="cascata">
+      <h2>1. Regra da Cascata</h2>
+      <p>Quando dois estilos entram em conflito, o navegador aplica o último lido, considerando <strong>ordem</strong>, <strong>especificidade</strong> e se há <code>!important</code>.</p>
+    </section>
+
+    <section id="especificidade">
+      <h2>2. Especificidade</h2>
+      <ul>
+        <li><code>Tag (p, h1, div)</code> → baixa especificidade.</li>
+        <li><code>.classe</code> → média especificidade.</li>
+        <li><code>#id</code> → alta especificidade.</li>
+      </ul>
+      <p>Se houver empate, vale o último definido no CSS.</p>
+    </section>
+
+    <section id="seletores">
+      <h2>3. Combinação de Seletores</h2>
+      <ul>
+        <li><code>.primeiro h1</code> → seleciona todo <code>h1</code> dentro de <code>.primeiro</code>.</li>
+        <li><code>.primeira > h1</code> → seleciona apenas o <code>h1</code> filho direto de <code>.primeira</code>.</li>
+        <li><code>.primeira h1 + h1</code> → seleciona o <code>h1</code> que vem logo depois de outro <code>h1</code> dentro de <code>.primeira</code>.</li>
+      </ul>
+    </section>
+
+    <section id="pseudo">
+      <h2>4. Pseudo-classes</h2>
+      <ul>
+        <li><code>:first-child</code> → seleciona o primeiro filho.</li>
+        <li><code>:last-child</code> → seleciona o último filho.</li>
+        <li><code>:nth-child(n)</code> → seleciona o n-ésimo filho (ordem geral).</li>
+        <li><code>:nth-of-type(n)</code> → seleciona o n-ésimo filho do mesmo tipo de tag.</li>
+      </ul>
+    </section>
+
+    <section id="display">
+      <h2>5. Diferenças entre <code>display: inline</code> e <code>display: block</code></h2>
+      <ul>
+        <li><strong>Inline</strong> → fica na mesma linha, não aceita <code>width</code>, <code>height</code>, <code>margin-top/bottom</code>.</li>
+        <li><strong>Block</strong> → ocupa a linha inteira, aceita todas as propriedades de tamanho e margem.</li>
+      </ul>
+    </section>
+
+    <section id="elementos">
+      <h2>6. Elementos por padrão</h2>
+      <ul>
+        <li><strong>Inline</strong>: <code>&lt;span&gt;</code>, <code>&lt;a&gt;</code>, <code>&lt;strong&gt;</code>, <code>&lt;em&gt;</code>.</li>
+        <li><strong>Block</strong>: <code>&lt;div&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;h1&gt;-&lt;h6&gt;</code>, <code>&lt;section&gt;</code>.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
